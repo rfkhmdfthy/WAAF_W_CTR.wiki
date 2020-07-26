@@ -1,6 +1,25 @@
-## **ATC STATIONS**<br>
-<br><br>
-## WARR<br>
+_Source [IVAO ID Website : UTA Under WAAF FIR](https://id.ivao.aero/page/uta-under-waaf-fir)_
+
+## ATC STATIONS
+
+## Center Controller
+**Ujung Control (West Area)**<br>
+WAAF_W_CTR 128.300 <br>
+
+**UTAs**<br>
+**Pangkalan Bun UTA<br>**
+Ujung Control WAAF_PKN_CTR 134.100 <br>
+**Surabaya UTA<br>**
+WAAF_SBY_CTR 123.900 <br>
+**Bali UTA<br>**
+WAAF_BLI_CTR 120.700 <br>
+**Makassar UTA<br>**
+WAAF_MKS_CTR 133.800 <br>
+**Nusa Tenggara UTA<br>**
+WAAF_NSA_CTR 128.300 <br>
+<br>
+## Aerodromes<br>
+### WARR<br>
 **Surabaya East Control**<br>
 WARR_E_APP 124.000<br>
 WARR_E_APP 122.850<br><br>
