@@ -1,5 +1,10 @@
 _Source [IVAO ID Website : UTA Under WAAF FIR](https://id.ivao.aero/page/uta-under-waaf-fir)_
 
+**BE ADVISED!!<br>
+Not all aerodrome datas and procedures are included, only stations listed here is facilitated in the sectorfile.**
+
+
+
 ## ATC STATIONS
 
 ## Center Controller
@@ -42,4 +47,8 @@ WARR_DEL 119.000<br><br>
 WARA_TWR 122.500;<br><br>
 ## WART<br>
 **Trunojoyo Tower**<br>
-WART_TWR 118.650;<br>
+WART_TWR 118.650 <br>
+
+## WADD<br>
+## WADL<br>
+## WATT<br>
