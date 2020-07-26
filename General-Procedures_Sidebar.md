@@ -1,5 +1,3 @@
-# General Procedures
-
 ## Center Controller Vertical Limit<br>
 
 C_CTR : FL245 - FL600 <br>
