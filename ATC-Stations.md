@@ -50,5 +50,17 @@ WARA_TWR 122.500;<br><br>
 WART_TWR 118.650 <br>
 
 ## WADD<br>
+**Bali Radar (East TMA)**
+WADD_E_APP 119.900<br>
+**Bali Radar (west TMA)**
+WADD_W_APP 119.300<br>
+**Bali Director**
+WADD_APP 119.700<br>
+**Ngurah Tower**
+WADD_TWR 118.100
+WADD_TWR 118.500
+**Ngurah Ground**
+WADD_GND 118.800
+
 ## WADL<br>
 ## WATT<br>
